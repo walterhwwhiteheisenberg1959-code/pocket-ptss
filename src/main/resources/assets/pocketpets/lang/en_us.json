@@ -1,0 +1,8 @@
+{
+  "itemGroup.pocketpets": "Pocket Pets",
+  "item.pocketpets.cage": "Cage",
+  "item.pocketpets.cage.filled": "Cage (%s)",
+  "item.pocketpets.cage.out": "Cage (%s is out)",
+  "block.pocketpets.pet_home": "Pet Home",
+  "enchantment.pocketpets.containment": "Containment"
+}

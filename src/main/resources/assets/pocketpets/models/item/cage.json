@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "pocketpets:item/cage",
+    "layer1": "pocketpets:item/cage_overlay"
+  }
+}

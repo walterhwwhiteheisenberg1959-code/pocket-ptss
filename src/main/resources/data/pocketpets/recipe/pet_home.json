@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [ "FFF", "FBF", "PPP" ],
+  "key": {
+    "F": { "item": "minecraft:oak_fence" },
+    "B": { "item": "pocketpets:cage" },
+    "P": { "item": "minecraft:oak_planks" }
+  },
+  "result": { "id": "pocketpets:pet_home", "count": 1 }
+}

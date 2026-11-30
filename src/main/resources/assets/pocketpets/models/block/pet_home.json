@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "pocketpets:block/pet_home_top",
+    "side": "pocketpets:block/pet_home_side",
+    "bottom": "pocketpets:block/pet_home_side"
+  }
+}

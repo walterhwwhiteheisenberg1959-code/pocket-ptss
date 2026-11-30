@@ -1,0 +1,28 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0.24,6.2)'
+}
+
+version = mod_version
+group = 'com.pocketpets'
+base { archivesName = mod_id }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// Reobfuscate the jar only if ForgeGradle created that task
+afterEvaluate {
+    if (tasks.findByName('reobfJar') != null) {
+        tasks.named('jar').configure { finalizedBy 'reobfJar' }
+    }
+}
